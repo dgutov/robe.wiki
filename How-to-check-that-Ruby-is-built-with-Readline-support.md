@@ -1,7 +1,7 @@
 Try this in the terminal:
 
 ```sh
-ruby -r readline -e "puts defined?(Readline) && Readline.name == 'Readline' && !/editline/i.match?(Readline::VERSION)"
+ruby -r readline -e 'puts defined?(Readline) && Readline.name == "Readline" && !/editline/i.match?(Readline::VERSION)'
 ```
 
 It should output `true`. If not:
